@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Aarju Upreti</title>
+    <link>http://localhost:1313/</link>
+    <description>Recent content on Aarju Upreti</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 06 Apr 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>About</title>
+      <link>http://localhost:1313/about/</link>
+      <pubDate>Mon, 06 Apr 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/about/</guid>
+      <description>&lt;p&gt;Hello, my name is Aarju Upreti.&lt;/p&gt;&#xA;&lt;p&gt;This is my Hugo website created for Portfolio A4 CI/CD.&lt;/p&gt;&#xA;&lt;p&gt;It is deployed using Netlify from a private GitHub repository.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>My First Post</title>
+      <link>http://localhost:1313/posts/my-first-post/</link>
+      <pubDate>Mon, 06 Apr 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/my-first-post/</guid>
+      <description>&lt;p&gt;Welcome to my website.&lt;/p&gt;&#xA;&lt;p&gt;This static site was built using Hugo and deployed through Netlify.&lt;/p&gt;&#xA;&lt;p&gt;Author: Aarju Upreti&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,4 @@
+baseURL = "https://example.netlify.app/"
+languageCode = "en-us"
+title = "Aarju Upreti"
+theme = "ananke"
